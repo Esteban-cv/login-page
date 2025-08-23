@@ -1,0 +1,10 @@
+body {
+    background: #4b4b4b;
+    background: linear-gradient(to right, #000000, #ffffff);
+}
+
+.bg {
+    background-image: url(/login/resources/img/backgroung-login.jpg);
+    background-position: center center;
+}
+
